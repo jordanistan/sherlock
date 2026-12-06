@@ -17,7 +17,6 @@ Instapaper
 LinkedIn
 Linktree
 LushStories
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -46,5 +45,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
-xHamster
