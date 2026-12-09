@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Championat
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -15,6 +17,8 @@ Hubski
 Instapaper
 LinkedIn
 Linktree
+LushStories
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -31,7 +35,6 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -41,4 +44,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
