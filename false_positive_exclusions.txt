@@ -10,7 +10,6 @@ Codolio
 Cracked Forum
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -20,7 +19,9 @@ LinkedIn
 Linktree
 LushStories
 Memrise
+Minecraft
 ObservableHQ
+Odysee
 PCGamer
 Rarible
 Realmeye
@@ -31,6 +32,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -46,3 +48,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
