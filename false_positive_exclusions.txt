@@ -4,6 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -21,7 +22,6 @@ LushStories
 Memrise
 ObservableHQ
 Odysee
-Outgress
 PCGamer
 Rarible
 Realmeye
